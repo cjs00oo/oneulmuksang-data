@@ -2,11 +2,15 @@
  "schema": 1,
  "planId": "saengsam",
  "month": "2027-01",
- "generatedAt": "2027-01-01T06:26:07+09:00",
+ "generatedAt": "2027-01-02T06:43:14+09:00",
  "days": [
   {
    "date": "2027-01-01",
    "reference": "눅1:1-7"
+  },
+  {
+   "date": "2027-01-02",
+   "reference": "눅1:8-25"
   }
  ]
 }
